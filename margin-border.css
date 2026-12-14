@@ -1,0 +1,15 @@
+div{
+    width: 100px;
+    height: 100px;
+    border: 1px solid salmon; /* memberikan garis untuk div karena disini yang di panggil tag div jadi semua div kena*/
+}
+
+#box-02{
+    /* margin-top: 10px;  -->> maksudnya jarak div atas dengan bawah itu 10px
+    margin-left: 25px; -->> akan bergeser kekanan jadi ada jarak di kirim 25px*/
+    /* margin: 10px 0px 0px 25px; --> cara bacanya kaya jarum jam , atas , kanan , bawah , kiri*/
+    /* margin: 10px 25px; -->> atas dan bawah 10px , kiri dan kanan 25px --> termasuk cara singkarnya*/
+    margin: 25px; /* atas kanan , bawah kiri , semuanya sama 25px*/
+    padding-top: 10px; /* isi dari kontennya akan memiliki jarak dengan broder patokannya ada di border div*/
+    padding-left: 30px; /* jarak konten dengan border akan bergeser kekiri dari border*/
+}

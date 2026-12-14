@@ -1,11 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ini bahasa nya bertulisan inggris-->
+  <head>
+    <!-- biasa untuk SEO ditaruh disini-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
+    <!-- Ini yang muncul di title browserna-->
+  </head>
+  <body>
+    <!-- Ini yang akan tampil oleh user -->
+    <h1>Purwadhika</h1>
+    <!-- Biasa untuk judul pxelnya lebih besar-->
+    <h2>Purwadhika</h2>
+    <!-- 1 paket ini disebut element-->
+    <h3>Purwadhika</h3>
+    <h4>Purwadhika</h4>
+    <h5>Purwadhika</h5>
+    <h6>Purwadhika</h6>
+
+    <p>Ini untuk penulisan paragraf</p>
+    <br />
+    <!-- Ini untuk enter atau baris baru-->
+
+    <!-- Type2 font-->
+    <b> Purwadhika</b>
+    <strong> Purwadhika</strong>
+    <i> Purwadhika</i>
+    <u>Purwadhika</u>
+    <mark>purwadhika</mark>
+    <del>purwadhika</del>
+
+    <!--
+List
+Ordered List OL
+Unordered List UL
+
+-->
+    <ol>
+      <!-- ini ada angka urutnya-->
+      <li>Baris 1</li>
+      <li>Baris 2</li>
+      <li>Baris 3</li>
+    </ol>
+
+    <ul>
+      <!-- Yang bedakan hanya tidak ada angka urutnya -->
+      <li>Baris 1</li>
+      <li>Baris 2</li>
+      <li>Baris 3</li>
+    </ul>
+
+    <div style="padding: 100px 100px" ;>
+      <table>
+        <!-- Cara membuat table-->
+        <thead>
+          <!-- Dsini untuk menulis judul head nya , jika ada 3 collomnya juga nanti datanya harus 3 (parents nya )-->
+          <th>No</th>
+          <!-- TH = table head-->
+          <th>Nama</th>
+          <th>Alamat</th>
+        </thead>
+        <tbody>
+          <!-- Untuk naruh data di body disini berisi data-->
+          <tr>
+            <!-- TR = TABLE ROW-->
+            <td>1</td>
+            <!--  TD == TABLE DATA-->
+            <td>EZ</td>
+            <td>bandung</td>
+            <!-- Perhatikan disini harus isi datanya juga 3-->
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>imaanuel</td>
+            <td>bintaro</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Abot</td>
+            <td>BSD</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td colspan="2">BAGUS</td>
+            <!-- Menggabungkan collom kiri dan kanan menjadi 1-->
+          </tr>
+          <tr>
+            <td rowspan="2">5</td>
+            <!-- menggabungkan baris atas dan bawah menjadi 1-->
+            <td rowspan="2">JAKA</td>
+            <td>Jawa</td>
+          </tr>
+          <tr>
+            <td>Jawa timur</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <form method="post">
+      <!-- cara penggunaan form dan ada beberapa inputnya-->
+      <input type="button" />
+      <input type="checkbox" />
+      <input type="color" />
+      <input type="date" />
+      <input type="datetime-local" />
+      <input type="email" />
+      <input type="file" placeholder="untuk upload file" />
+      <input type="hidden" />
+      <input type="image" />
+      <input type="month" />
+      <input type="number" />
+      <input type="password" placeholder="akan bintang2" />
+      <input type="radio" />
+      <input type="range" />
+      <input type="reset" />
+      <input type="search" />
+      <input type="submit" />
+      <input type="tel" />
+      <input type="text" placeholder=" type your username" />
+      <input type="time" />
+      <input type="url" />
+      <input type="week" />
+
+      <select> <!-- agar user meinput data tidak diluar pilihan-->
+        <option>Province</option> <!-- isi dari pilihannya-->
+        <option>Jawa timur</option>
+        <option>jakarta</option>
+        <option>bandung</option>
+      </select>
+
+      <fieldset> <!-- lebih agar lebih rapi saja-->
+        <legend>Preference</legend>
+        <label>City</label>
+        <select>
+          <option>bandung</option>
+          <option>bogor</option>
+          <option>jakarta</option>
+        </select>
+      </fieldset>
+      <button>Sumbit</button>
+      <!-- Biasa form ada tombol submitnya-->
+    </form>
+
+    <div>
+      <!-- Sebagai pemisah saja div dan harus disi agar terlihat-->
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit, non
+        eligendi. Commodi aliquid quis, necessitatibus ducimus debitis odio eum
+        sequi incidunt laudantium vitae deleniti repellat. Quis non sunt ullam
+        dolorem.
+      </p>
+    </div>
+
+    <!-- Absolute Links mengarah ke link luar bukan web kita-->
+    <img src="https://" width="150px" height="100px" alt="Ini gambar" />
+    <!--Relative Links maksudnya yang mengarah ke webkita sendiri-->
+    <img
+      src="./gambarkita.webp"
+      width="150px"
+      height="100px"
+      alt="Ini gambar"
+    />
+
+    <!-- kalau mau keluar ke directori keluar jauh-->
+    <img
+      src="./../../gambarkita.webp"
+      width="150px"
+      height="100px"
+      alt="Ini gambar"
+    />
+    <figure>
+      <img
+        src="./../../gambarkita.webp"
+        width="150px"
+        height="100px"
+        alt="Ini gambar"
+      />
+
+      <figcaption>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. At vel atque
+        cumque suscipit? Facilis est at earum architecto officia ut minima
+        corrupti voluptatem blanditiis sint repellendus vitae, aspernatur
+        necessitatibus accusantium.
+      </figcaption>
+    </figure>
+    <a href="https//www.google.com">Google</a>
+    <a href="https//www.google.com" target="_blank">Google</a> <!-- kalau mau ketika klik membuka tab baru gunakan target="_blank"-->
+  </body>
 </html>

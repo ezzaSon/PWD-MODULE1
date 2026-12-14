@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        /* 
+            1. Tag Selector > number 4 priority >> nomer 5 universar wildcard
+            2. Id Selector > number 2 priority
+            3. Class Selector > number 3 priority
+        */
+
+        /* Tag Selector : penggunaan css menggunakan tag caranya seperti ini*/
+        h2 {
+            color: salmon;
+            font-size: 48px;
+        }
+
+        /* Id Selector: harus di awali dengan menggunakan tanda # untuk Id */
+        #title-01{
+            color: rgb(51, 0, 255);
+            text-align: right;
+        }
+
+        /* Class Selector: jika penggunan class harus di awali dengan menggunakan titik */
+        .title-02{
+            color: blueviolet;
+        }
+
+        .text-format{
+            text-align: right;
+        }
+
+        .text-large{
+            font-size: 48px;
+        }
+
+        .text-medium{
+            font-size: 32px;
+        }
+
+        .text-small{
+            font-size: 24px;
+        }
+
+        .color-main{
+            color: blue;
+        }
+
+        .color-second{
+            color: green;
+        }
+
+
+
+    </style>
+    <link rel="stylesheet" href="introcss.css"> <!-- ini untuk ambil css external-->
+  </head>
+  <body>
+    <!--Inline sytle : menaruh css nya pada dalam elementnya , jika ingin menambahkan taruh di sampingnya No.1 priority-->
+    <h1 style="color: blue; font-size: 48px; text-align: center">Purwadhika</h1>
+    <h5 style="color: blueviolet">Hello word</h5>
+    <!-- Internal style : css nya taruh di style di head ada 3 cara pengambilannya-->
+    <h2>Job connector fullstack web development</h2>
+    <h3 id="title-01">PWD BSD</h3>
+    <!-- Jika menggunakan class bisa menggunakan css lebih banyak tidak seperti menggunakan ID-->
+    <h4 class="title-02 title-03">BSD</h4>
+
+    <!-- External style: mengambil CSS nya pada file luar seperti export import | bisa digunakan lebih banyak csss-->
+     <h1 id="defryan" class="text-large text-bold">Defrian</h1>
+  </body>
+</html>

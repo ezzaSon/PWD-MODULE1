@@ -1,0 +1,16 @@
+/*
+Cara penggunaannya sama aja kaya internal style bedanya css nya bukan taruh di tag <style> tapi di taruh di file css tinggal di import aja
+
+*/
+
+#defryan {
+  color: rgb(238, 186, 130);
+}
+
+.text-large {
+  font-size: 48px;
+}
+
+.text-bold {
+  font-weight: bold;
+}
